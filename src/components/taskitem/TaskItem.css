@@ -1,0 +1,47 @@
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.task-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  cursor: pointer;
+  color: #333;
+  overflow-wrap: anywhere;
+}
+
+.task-label input {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+  accent-color: #7770c5;
+}
+
+.task-item.completed .task-label span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.delete-btn {
+  border: none;
+  background: #e75b65;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #cf424d;
+}

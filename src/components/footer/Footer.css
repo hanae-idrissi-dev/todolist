@@ -1,0 +1,24 @@
+
+.footer {
+  background: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  border-top: 1px solid #eee;
+  color: #777;
+}
+
+.footer p:first-child {
+  color: #7770c5;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer span {
+  font-size: 13px;
+}

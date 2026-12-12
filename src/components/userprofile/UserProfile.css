@@ -1,0 +1,70 @@
+.profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.profile-card {
+  position: relative;
+  width: 320px;
+  max-width: 90%;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.profile-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 65px;
+  height: 65px;
+  background: #eeeaff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  margin: auto;
+}
+
+.profile-card h2 {
+  text-align: center;
+  color: #7770c5;
+  margin: 15px 0 25px;
+}
+
+.profile-info p {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  overflow-wrap: anywhere;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #e75b65;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #cf424d;
+}

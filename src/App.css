@@ -1,0 +1,138 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s, color 0.3s;
+}
+
+.main-content {
+  flex: 1;
+  width:100% ;
+}
+
+.todo-container {
+  flex: 1;
+}
+
+.footer {
+  margin-top: auto;
+}
+
+/* LIGHT THEME */
+.theme-light {
+  background: #f3f4f8;
+  color: #333333;
+}
+
+
+.app.theme-light .menu-drawer .theme-options button {
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+}
+
+.app.theme-light .menu-drawer .theme-options button.active {
+  background: #7770c5;
+  color: #ffffff;
+  border-color: #7770c5;
+}
+
+.theme-dark {
+  background: #20212b;
+  color: #ffffff;
+}
+
+.theme-dark .navbar,
+.theme-dark .footer,
+.theme-dark .task-item,
+.theme-dark .menu-drawer,
+.theme-dark .theme-options button {
+  background: #30313e;
+  color: #ffffff;
+}
+
+.theme-dark .task-label,
+.theme-dark .profile-info p {
+  color: #ffffff;
+}
+
+.theme-dark .todo-form input {
+  background: #30313e;
+  color: #ffffff;
+  border-color: #555555;
+}
+
+.theme-dark .theme-options button {
+  border-color: #555555;
+}
+
+.theme-dark .theme-options button.active {
+  background: #7770c5;
+  color: #ffffff;
+  border-color: #7770c5;
+}
+
+
+.theme-dark .profile-card {
+  background: #30313e;
+  color: #ffffff;
+}
+
+.theme-dark .profile-card h2 {
+  color: #b9adff;
+}
+
+.theme-dark .profile-info p {
+  color: #ffffff;
+  border-bottom-color: #50515e;
+}
+
+.theme-dark .profile-close {
+  color: #ffffff;
+}
+
+
+.theme-purple {
+  background: #eee9ff;
+  color: #44366e;
+}
+
+.theme-purple .navbar,
+.theme-purple .footer,
+.theme-purple .task-item,
+.theme-purple .menu-drawer {
+  background: #f8f5ff;
+}
