@@ -1,7 +1,6 @@
-
 import './Navbar.css';
 
-function Navbar({ utilisateur, onProfileClick, onMenuClick }) {
+function Navbar({ utilisateur, onProfileClick, onMenuClick, darkMode, onToggleTheme }) {
 
   return (
     <nav className="navbar">
@@ -12,12 +11,20 @@ function Navbar({ utilisateur, onProfileClick, onMenuClick }) {
 
       <h2>Todo App</h2>
 
-      <button
-        className="profile-btn"
-        onClick={onProfileClick}
-      >
-        <span>👤</span>
+      <button className="theme-btn" onClick={onToggleTheme}>
+        {darkMode ? '☀️' : '🌙'}
       </button>
+
+      <button
+  className="profile-btn"
+  onClick={onProfileClick}
+>
+  {utilisateur.photo ? (
+    <img src={utilisateur.photo} alt="Profil" />
+  ) : (
+    <span>👤</span>
+  )}
+</button>
 
     </nav>
   );

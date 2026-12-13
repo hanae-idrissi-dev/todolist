@@ -61,10 +61,12 @@ function App() {
 
         <>
           <Navbar
-            utilisateur={utilisateur}
-            onMenuClick={() => setMenuOuvert(true)}
-            onProfileClick={() => setProfilOuvert(true)}
-          />
+  utilisateur={utilisateur}
+  onMenuClick={() => setMenuOuvert(true)}
+  onProfileClick={() => setProfilOuvert(true)}
+  darkMode={theme === 'dark'}
+  onToggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+/>
 
           <MenuDrawer
             isOpen={menuOuvert}

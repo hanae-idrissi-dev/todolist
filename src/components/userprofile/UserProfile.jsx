@@ -18,9 +18,13 @@ function UserProfile({ utilisateur, isOpen, onClose, onLogout }) {
           ×
         </button>
 
-        <div className="profile-avatar">
-          👤
-        </div>
+       <div className="profile-avatar">
+  {utilisateur.photo ? (
+    <img src={utilisateur.photo} alt="Photo de profil" />
+  ) : (
+    '👤'
+  )}
+</div>
 
         <h2>Mon Profil</h2>
 
